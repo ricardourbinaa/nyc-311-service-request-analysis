@@ -1,0 +1,20 @@
+
+# Raw and processed datasets
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Database files
+*.db
+*.sqlite
+*.dump
+*.backup
+*.pgdump
+
+# Environment variables
+.env
+.env.*
+!.env.example
