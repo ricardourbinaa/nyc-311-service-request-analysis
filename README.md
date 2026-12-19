@@ -47,6 +47,8 @@ python -m streamlit run app/dashboard.py
 
 The local `.env` password file is ignored by Git. Commit `.env.example`, not `.env`, and never share the real password.
 
+![NYC 311 Dashboard](screenshots/dashboard3.png)
+
 ## Recreate the database
 
 For a fresh local setup, create an empty PostgreSQL database, apply `sql/schema.sql`, and place the four source CSVs in `data/raw/` with the filenames expected by `scripts/import_data.py`. Then run:
