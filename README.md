@@ -59,6 +59,8 @@ python scripts/import_data.py
 
 The importer appends records and commits each CSV file. Run it only against an empty `service_requests` table; do not rerun it on the populated table.
 
+![NYC 311 Dashboard](screenshots/dashboard4.png)
+
 ## Project files
 
 ```text
