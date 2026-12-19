@@ -21,6 +21,8 @@ The local 2025 dataset contains 3,655,441 records. Raw CSVs and database files a
 - “Near 60 days” means a recorded closure within one hour of 1,440 elapsed hours. The timestamp pattern does not explain why those requests closed then.
 - The map uses records with coordinates inside the NYC map extent. The all-request view groups locations into roughly 1 km cells; the near-60-day view uses finer cells and shows the busiest locations. Borough request counts are not population-adjusted.
 
+![NYC 311 dashboard geographic](screenshots/dashboard2.png)
+
 ## Run locally
 
 The app expects PostgreSQL on `localhost:5432`, database `nyc_311_analytics`, user `postgres`, and a populated `service_requests` table.
