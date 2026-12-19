@@ -11,6 +11,7 @@ A Streamlit dashboard for exploring 2025 NYC 311 service requests stored in Post
 
 The dashboard uses the existing `service_requests` table. It does not create or modify database objects.
 
+![NYC 311 dashboard overview](screenshots/dashboard1.png)
 ## Data and interpretation
 
 The local 2025 dataset contains 3,655,441 records. Raw CSVs and database files are not included in this repository. Provide your own authorized NYC 311 extract if you want to recreate the local database.
