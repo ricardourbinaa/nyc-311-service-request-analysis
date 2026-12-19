@@ -71,6 +71,7 @@ sql/schema.sql            Table definition for a fresh database
 sql/analysis.sql          Exploratory SQL analysis
 ```
 
+![NYC 311 Dashboard](screenshots/dashboard5.png)
 ## Tools
 
 Python · PostgreSQL · Streamlit · pandas · Plotly
